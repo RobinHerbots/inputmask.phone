@@ -1,8 +1,8 @@
+# This inputmask phone extension is know incorporated / and back maintained in the Inputmask repository.
+
+
 # inputmask.phone
 Phone alias for Inputmask
-
-This inputmask phone extension is know incorporated / and back maintained in the Inputmask repository.
-
 
 In the inputmask.phone.extensions you can find the abstractphone alias which is like the base for the phone aliases.
 In the extra/phone-codes folder you find some implementations.
